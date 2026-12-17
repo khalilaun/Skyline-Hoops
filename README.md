@@ -3,7 +3,9 @@
 
 Choose 1v1, 2v2 or 3v3. Play to 11 points against computer opponents with a 14-second shot clock.
 
-![Skyline Hoops gameplay](Gameplay.png)
+<a href="./Gameplay.png?raw=true"><img src="./Gameplay.png" alt="Skyline Hoops gameplay" width="720"></a>
+
+[Open full-resolution gameplay screenshot](./Gameplay.png?raw=true)
 
 ## How to play
 
@@ -35,4 +37,4 @@ The C# files above are included for quick review. The ZIP contains the full proj
 
 ## Screenshots
 
-![Skyline Hoops menu](Menu.png)
+<a href="./Menu.png?raw=true"><img src="./Menu.png" alt="Skyline Hoops menu" width="720"></a>
