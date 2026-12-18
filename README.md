@@ -1,6 +1,8 @@
 # Skyline Hoops
 **Rooftop basketball against the CPU** · Unity 6 · C# · Khalil Aun
 
+**[Download for Mac](https://github.com/khalilaun/Skyline-Hoops/releases/download/v1.0.0/Skyline-Hoops-Mac.zip)** · Unzip and open the app. Unity is not required.
+
 Choose 1v1, 2v2 or 3v3. Play to 11 points against computer opponents with a 14-second shot clock.
 
 <a href="./Gameplay.png?raw=true"><img src="./Gameplay.png" alt="Skyline Hoops gameplay" width="720"></a>
